@@ -1,0 +1,101 @@
+/* Importar fuentes */
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400italic,400,300,600');
+
+:root {
+    --color-principal: #350503;
+    --color-hover: #0099cc;
+}
+
+/* Ajustes Generales */
+body {
+    font-family: 'Arvo', serif;
+    font-weight: 300;
+}
+
+/* Contenedor de video para que cubra todo */
+.contacto-container {
+    min-height: 100vh;
+}
+
+/* El bloque oscuro de la izquierda */
+.idea {
+    background-color: rgba(53, 5, 3, 0.95);
+    color: white;
+    font-family: 'Arvo', serif;
+    text-align: center;
+}
+
+#ti { font-size: 2rem; font-weight: bold; }
+#des { font-size: 1.2rem; margin-bottom: 2rem; }
+
+/* Estilos del Formulario */
+#contact {
+    background: #F9F9F9;
+    border-radius: 0; /* Bootstrap lo maneja en el container */
+}
+
+#contact h3 {
+    color: var(--color-principal);
+    font-family: 'Lobster', cursive;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+#contact h4 {
+    font-family: 'Arvo', serif;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+#contact input, #contact textarea {
+    width: 100%;
+    border: 1px solid #CCC;
+    background: #FFF;
+    padding: 12px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+#contact input:focus, #contact textarea:focus {
+    border-color: var(--color-principal);
+    outline: none;
+}
+
+#contact textarea {
+    height: 120px;
+    resize: none;
+}
+
+#contact button[type="submit"] {
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    background: var(--color-principal);
+    color: #FFF;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+#contact button[type="submit"]:hover {
+    background: var(--color-hover);
+}
+
+/* Utilidad para accesibilidad */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* El mapa y video ahora son responsivos nativos de Bootstrap */
+.object-fit-cover {
+    object-fit: cover;
+}

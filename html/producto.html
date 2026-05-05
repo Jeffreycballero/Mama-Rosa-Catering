@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Productos | Mama Rosa</title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="/imagenes y videos/logo-imagen.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/inicio.css">
+    <link rel="stylesheet" href="/css/producto.css">
+</head>
+<body>
+    <!-- Botón WhatsApp -->
+    <a href="https://wa.me/14156881701" class="btn-wsp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Menú de Navegación -->
+    <header class="sticky-top bg-white border-bottom">
+        <nav class="navbar navbar-expand-lg navbar-light container py-3">
+            <a class="navbar-brand" href="#">
+                <img src="/imagenes y videos/logo pagina web.png" alt="Logo Mama Rosa" height="80">
+            </a>
+
+            <!-- El botón DEBE tener data-bs-toggle y data-bs-target -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- El ID aquí debe ser exactamente el mismo que el target del botón -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-lg-4">
+                    <li class="nav-item"><a class="nav-link" href="/html/inicio.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/html/producto.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/servicio.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="d-none d-lg-flex gap-3">
+                <a href="#" class="text-dark fs-4"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="text-dark fs-4"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Imagen de Cabecera -->
+    <section class="w-100 overflow-hidden hero-products">
+        <img src="/imagenes y videos/fondo.jpg" class="img-fluid w-100 object-fit-cover h-100" alt="Fondo Productos">
+    </section>
+
+    <main class="container my-5">
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="nuestros-productos container py-5">
+            <h1 class="text-center mb-5 welcome-title">DESCUBRE <b>NUESTROS VARIADOS PRODUCTOS</b></h1>
+
+            <!-- CATEGORÍA: PLATOS PRINCIPALES -->
+            <div class="category-section mb-5">
+                <h2 class="bg-peru text-white p-3 rounded-pill text-center mb-4 fs-4 shadow-sm">PLATOS PRINCIPALES</h2>
+                <div class="row g-4">
+
+                    <!-- Pollo a la Brasa -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/POLLO A LA BRASA.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Pollo a la Brasa">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h3 class="card-title badge-title">POLLO A LA BRASA</h4>
+                                        <p class="card-text text-brown small">Pollo marinado en una mezcla de hierbas y especias, asado en horno especial y servido con papas y ensalada.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Lomo Saltado -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/LOMO SALTADO.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Lomo Saltado">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">LOMO SALTADO</h4>
+                                        <p class="card-text text-brown small">Un plato popular que combina influencias chinas y peruanas en un salteado de res exquisito[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Pollo al Horno -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/POLLO AL HORNO.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Pollo al Horno">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">POLLO AL HORNO</h4>
+                                        <p class="card-text text-brown small">Una forma versátil y deliciosa de cocinar el pollo, con un dorado perfecto[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Arroz con Pollo / Pavo -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/ARROZ CON POLLO.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Arroz con Pollo">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">PAVO ASADO</h4>
+                                        <p class="card-text text-brown small">Pavo asado lentamente con hierbas y especias seleccionadas[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Ceviche -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/ceviche.webp" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Ceviche">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">CEVICHE</h4>
+                                        <p class="card-text text-brown small">Nuestro plato bandera: pescado o mariscos frescos marinados en jugo de limón[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Carapulcra -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/carapulcra.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Carapulcra">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">CARAPULCRA</h4>
+                                        <p class="card-text text-brown small">Guiso indígena hecho con papa seca y diversas carnes como pollo, gallina y cerdo[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Tallarines -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/tallarines.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Tallarines">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">TALLARINES</h4>
+                                        <p class="card-text text-brown small">Pasta bañada en una rica salsa (tomate o espinaca) y acompañada de carne[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Ají de Gallina -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/aji_gallina.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Ají de Gallina">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">AJÍ DE GALLINA</h4>
+                                        <p class="card-text text-brown small">Crema espesa de ají con pechuga de pollo deshilachada, servida con papas y arroz[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        
+            <!-- CATEGORÍA: GUARNICIONES -->
+            <div class="category-section mb-5">
+                <h2 class="bg-peru text-white p-3 rounded-pill text-center mb-4 fs-4 shadow-sm">ACOMPAÑAMIENTOS</h2>
+                <div class="row g-4">
+
+                    <!-- Ensaladas -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/ENSALADAS.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Ensaladas">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">ENSALADAS FRESCAS</h4>
+                                        <p class="card-text text-brown small">Variedad de vegetales frescos con aliños ligeros y naturales[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Huancaína -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/huancaina.png" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Huancaína">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">SALSA HUANCAÍNA</h4>
+                                        <p class="card-text text-brown small">Salsa cremosa, ligeramente picante y con un toque suave de queso[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Arroz -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/ARROZ CLASICO.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Arroz">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">ARROZ BLANCO / VEGETALES</h4>
+                                        <p class="card-text text-brown small">La opción clásica y perfecta para acompañar cualquier plato[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Ocopa -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/OCOPA.webp" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Ocopa">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">SALSA OCOPA</h4>
+                                        <p class="card-text text-brown small">Salsa tradicional espesa y cremosa con el toque único del huacatay[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        
+            <!-- CATEGORÍA: BOCADITOS -->
+            <div class="category-section mb-5">
+                <h2 class="bg-peru text-white p-3 rounded-pill text-center mb-4 fs-4 shadow-sm">BOCADITOS Y SNACKS</h2>
+                <div class="row g-4">
+
+                    <!-- Anticuchos -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/ANTICUCHOS.webp" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Anticuchos">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">ANTICUCHOS</h4>
+                                        <p class="card-text text-brown small">Brochetas de corazón de res marinadas en especias y asadas a la parrilla[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Causitas -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/CAUSITAS.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Causitas">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">CAUSITAS RELLENAS</h4>
+                                        <p class="card-text text-brown small">Pequeñas porciones individuales de causa con rellenos variados[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Petipanes / Sliders -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/PETIPANES.png" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Sliders">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">MINI SLIDERS</h4>
+                                        <p class="card-text text-brown small">Personalizados con queso, tocino, cebolla caramelizada y más[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Nuggets -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/TROZITOS DE POLLO.avif" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Nuggets">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">TROZOS DE POLLO</h4>
+                                        <p class="card-text text-brown small">Servidos con salsas como barbacoa, mostaza miel o ranch[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Alitas -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/PIERNAS DE POLLO.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Alitas">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">ALITAS DE POLLO</h4>
+                                        <p class="card-text text-brown small">Marinadas y cocinadas con nuestra mezcla especial de especias y salsas[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Albóndigas -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/BOLITAS DE CARNE.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Albóndigas">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">ALBÓNDIGAS</h4>
+                                        <p class="card-text text-brown small">Pequeñas esferas de carne molida sazonadas a la perfección[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Empanadas -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/EMPANADAS.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Empanadas">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">EMPANADAS</h4>
+                                        <p class="card-text text-brown small">Masa dorada y crujiente con rellenos salados o dulces según prefieras[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                
+                    <!-- Alfajores -->
+                    <article class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm product-card">
+                            <div class="row g-0 align-items-center p-3">
+                                <figure class="col-4 text-center">
+                                    <img src="/imagenes y videos/ALFAJORES.jpg" class="img-fluid rounded-circle border border-dark border-3 product-img-thumb" alt="Alfajores">
+                                </figure>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <h4 class="card-title badge-title">ALFAJORES</h4>
+                                        <p class="card-text text-brown small">Deliciosos dulces de galletas suaves rellenas de manjar blanco[cite: 4].</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECCIÓN FORMULARIO CON VIDEO -->
+        <section class="row mt-5 g-0 rounded shadow overflow-hidden position-relative contact-section">
+            <video class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover z-0" autoplay muted loop>
+                <source src="/imagenes y videos/video formulario.mp4" type="video/mp4">
+            </video>
+            
+            <div class="col-lg-5 p-5 bg-dark-overlay text-white z-1 d-flex flex-column justify-content-center">
+                <h3 class="fw-bold mb-4">PEDIDOS Y CONSULTAS</h3>
+                <p class="lead italic">"Servicio dedicado para eventos corporativos y sociales."</p>
+                <p>Ayúdanos con detalles como: Presupuesto estimado, hora de inicio y ubicación del evento.</p>
+            </div>
+
+            <div class="col-lg-7 p-5 bg-light z-1">
+                <form action="https://formsubmit.co/..." method="post">
+                    <h3 class="text-brown mb-4">SOLICITA UNA PROPUESTA</h3>
+                    <div class="row g-3">
+                        <div class="col-md-6"><input type="text" class="form-control" placeholder="Nombre" required></div>
+                        <div class="col-md-6"><input type="text" class="form-control" placeholder="Apellido" required></div>
+                        <div class="col-md-6"><input type="email" class="form-control" placeholder="Email" required></div>
+                        <div class="col-md-6"><input type="tel" class="form-control" placeholder="Teléfono" required></div>
+                        <div class="col-12">
+                            <textarea class="form-control" rows="3" placeholder="Cuéntanos más detalles sobre tu evento..." required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-peru w-100 py-2">ENVIAR SOLICITUD</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-5 text-center border-top">
+        <div class="container">
+            <!-- Logo envuelto en un link (buena práctica) -->
+            <a href="/index.html" class="d-inline-block mb-3">
+                <img src="/imagenes y videos/logo pagina web.png" alt="Logo de Mama Rosa Catering" height="80">
+            </a>
+
+            <!-- Información de contacto usando la etiqueta address -->
+            <address class="mb-3">
+                <p class="mb-1 fw-bold">
+                    <i class="fa-solid fa-phone me-2"></i>
+                    <a href="tel:+14156881701" class="text-decoration-none text-brown">+1 (415) 688-1701</a>
+                </p>
+                <p class="mb-1">
+                    <i class="fa-solid fa-envelope me-2"></i>
+                    <a href="mailto:mrcateringcontacto@gmail.com" class="text-decoration-none text-dark">mrcateringcontacto@gmail.com</a>
+                </p>
+                <p class="mb-0 text-muted small">Representante: Sthepanie Lady Gonzales Palacios</p>
+            </address>
+
+            <!-- Redes sociales en una lista (más semántico que divs sueltos) -->
+            <nav aria-label="Redes sociales" class="mb-3">
+                <ul class="list-unstyled d-flex justify-content-center gap-3 fs-4 mb-0">
+                    <li><a href="#" class="text-dark" title="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#" class="text-dark" title="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </nav>
+
+            <!-- Copyright -->
+            <div class="border-top pt-3">
+                <p class="small text-muted mb-0">© 2025 <strong>Mama Rosa Catering</strong>. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

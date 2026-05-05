@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mama Rosa Catering</title>
+    <!-- Favicon -->
+    <link rel="icon" href="/imagenes y videos/logo-imagen.ico">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/8d0a081f8f.js" crossorigin="anonymous"></script>
+    <!-- Tus estilos personalizados -->
+    <link rel="stylesheet" href="/css/inicio.css">
+    <link rel="stylesheet" href="/css/contacto.css">
+</head>
+<body>
+    
+    <!-- Botón de WhatsApp Flotante -->
+    <a href="https://api.whatsapp.com/send?phone=+14156881701" class="btn-wsp position-fixed bottom-0 end-0 m-4 z-3" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- CABECERA: Navegación -->
+    <header class="sticky-top bg-white border-bottom">
+        <nav class="navbar navbar-expand-lg navbar-light container py-3">
+            <a class="navbar-brand" href="#">
+                <img src="/imagenes y videos/logo pagina web.png" alt="Logo Mama Rosa" height="80">
+            </a>
+
+            <!-- El botón DEBE tener data-bs-toggle y data-bs-target -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- El ID aquí debe ser exactamente el mismo que el target del botón -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-lg-4">
+                    <li class="nav-item"><a class="nav-link" href="/html/inicio.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/producto.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/servicio.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/html/contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="d-none d-lg-flex gap-3">
+                <a href="#" class="text-dark fs-4"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="text-dark fs-4"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+      <!-- SECCIÓN FORMULARIO CON VIDEO -->
+      <section class="contacto-container position-relative overflow-hidden min-vh-100 d-flex align-items-center">
+        <!-- Video de fondo -->
+        <video id="video1" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover z-0" autoplay muted loop>
+          <source src="/imagenes y videos/video formulario.mp4" type="video/mp4">
+        </video>
+      
+        <div class="container position-relative z-1 py-5">
+          <div class="row g-0 rounded shadow-lg overflow-hidden border-0">
+
+            <!-- Bloque de Idea (Izquierda) -->
+            <div class="col-lg-6 idea p-5 d-flex flex-column justify-content-center">
+              <h1 id="ti" class="mb-4">PARA CONSULTAS O PEDIDOS</h1>
+              <p id="des">"Servicio dedicado a eventos corporativos y sociales."</p>
+              <div id="des1">
+                <p>Deseamos ayudarte a hacer inolvidable tu reunión.</p>
+                <p class="small fw-bold mt-3">DETÁLLANOS UN POCO MÁS:</p>
+                <ul class="list-unstyled small">
+                  <li>• Presupuesto estimado</li>
+                  <li>• Hora de inicio/Duración</li>
+                  <li>• Lugar del evento</li>
+                </ul>
+              </div>
+            </div>
+          
+            <!-- Formulario (Derecha) -->
+            <div class="col-lg-6">
+              <form id="contact" action="https://formsubmit.co/mr_contact_us@mamarosacatering.com" method="post" class="h-100 p-4 p-md-5">
+                <h3>QUIERO UNA PROPUESTA</h3>
+                <h4>Queremos conocerte mejor...</h4>
+
+                <div class="row g-2">
+                  <div class="col-md-6">
+                    <label for="nombre" class="visually-hidden">Nombre</label>
+                    <input id="nombre" name="nombre" placeholder="Nombre" type="text" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="apellido" class="visually-hidden">Apellido</label>
+                    <input id="apellido" name="apellido" placeholder="Apellido" type="text" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="email" class="visually-hidden">Email</label>
+                    <input id="email" name="email" placeholder="Correo electrónico" type="email" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="tel" class="visually-hidden">Teléfono</label>
+                    <input id="tel" name="tel" placeholder="Teléfono móvil" type="tel" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="tipo" class="visually-hidden">Tipo Evento</label>
+                    <input id="tipo" name="tipo" placeholder="Tipo de evento" type="text" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="mensaje" class="visually-hidden">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Detállanos un poco más..." required></textarea>
+                  </div>
+                  <div class="col-12 mt-3">
+                    <button name="submit" type="submit" id="contact-submit">ENVIAR SOLICITUD</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          
+          </div>
+        </div>
+      </section>
+    
+      <!-- SECCIÓN: HORARIO -->
+      <section class="py-5 bg-light">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-md-6 text-center text-md-start">
+              <h3 class="fw-bold mb-3">HORARIO DE SERVICIO</h3>
+              <p class="fs-5 text-muted mb-2">Visítanos</p>
+              <div class="p-3 border-start border-danger border-4 bg-white shadow-sm mb-2">
+                <p class="m-0 fw-bold">LUNES - VIERNES</p>
+                <p class="m-0">8:00 am - 7:00 pm</p>
+              </div>
+              <div class="p-3 border-start border-danger border-4 bg-white shadow-sm">
+                <p class="m-0 fw-bold">LUNES - DOMINGO</p>
+                <p class="m-0 text-danger">ENTREGAS PROGRAMADAS</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <figure class="m-0 rounded shadow overflow-hidden">
+                <img src="/imagenes y videos/visitanos.jpg" class="img-fluid w-100" alt="Vista del local Mama Rosa">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-5 text-center border-top">
+        <div class="container">
+            <!-- Logo envuelto en un link (buena práctica) -->
+            <a href="/index.html" class="d-inline-block mb-3">
+                <img src="/imagenes y videos/logo pagina web.png" alt="Logo de Mama Rosa Catering" height="80">
+            </a>
+
+            <!-- Información de contacto usando la etiqueta address -->
+            <address class="mb-3">
+                <p class="mb-1 fw-bold">
+                    <i class="fa-solid fa-phone me-2"></i>
+                    <a href="tel:+14156881701" class="text-decoration-none text-brown">+1 (415) 688-1701</a>
+                </p>
+                <p class="mb-1">
+                    <i class="fa-solid fa-envelope me-2"></i>
+                    <a href="mailto:mrcateringcontacto@gmail.com" class="text-decoration-none text-dark">mrcateringcontacto@gmail.com</a>
+                </p>
+                <p class="mb-0 text-muted small">Representante: Sthepanie Lady Gonzales Palacios</p>
+            </address>
+
+            <!-- Redes sociales en una lista (más semántico que divs sueltos) -->
+            <nav aria-label="Redes sociales" class="mb-3">
+                <ul class="list-unstyled d-flex justify-content-center gap-3 fs-4 mb-0">
+                    <li><a href="#" class="text-dark" title="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#" class="text-dark" title="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </nav>
+
+            <!-- Copyright -->
+            <div class="border-top pt-3">
+                <p class="small text-muted mb-0">© 2025 <strong>Mama Rosa Catering</strong>. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

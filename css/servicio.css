@@ -1,0 +1,34 @@
+/* Importar fuentes */
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400italic,400,300,600');
+
+.bg-blanchedalmond {
+    background-color: blanchedalmond;
+}
+
+.text-brown {
+    color: #350503;
+}
+
+.badge-time {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #350503;
+    color: white;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* Ajuste para que las imágenes no se vean aplastadas en móvil */
+@media (max-width: 991px) {
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .row img {
+        height: 250px;
+    }
+}
